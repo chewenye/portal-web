@@ -1,0 +1,37 @@
+{
+  "name": "sub-order",
+  "version": "1.0.0",
+  "private": true,
+  "exports": {
+    "./locales": "./src/locales/index.ts"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "type-check": "vue-tsc --noEmit",
+    "preview": "serve dist -p 8902"
+  },
+  "dependencies": {
+    "vue": "catalog:",
+    "vue-router": "catalog:",
+    "pinia": "catalog:",
+    "ant-design-vue": "catalog:",
+    "@ant-design/icons-vue": "catalog:",
+    "@portal-web/shared": "workspace:*",
+    "pinia-plugin-persistedstate": "catalog:",
+    "vue-i18n": "catalog:",
+    "dayjs": "catalog:"
+  },
+  "devDependencies": {
+    "@vue/cli-service": "catalog:",
+    "@vue/cli-plugin-typescript": "catalog:",
+    "vue-tsc": "catalog:",
+    "typescript": "catalog:",
+    "webpack": "catalog:",
+    "sass": "catalog:",
+    "sass-loader": "catalog:",
+    "@types/node": "catalog:",
+    "serve": "^14.2.1"
+  }
+}

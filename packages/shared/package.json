@@ -1,0 +1,77 @@
+{
+  "name": "@portal-web/shared",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts"
+    },
+    "./types": "./src/types/index.ts",
+    "./types/*": "./src/types/*.ts",
+    "./utils": "./src/utils/index.ts",
+    "./utils/http": "./src/utils/http/index.ts",
+    "./utils/websocket": "./src/utils/websocket/index.ts",
+    "./utils/*": "./src/utils/*.ts",
+    "./hooks": "./src/hooks/index.ts",
+    "./hooks/*": "./src/hooks/*.ts",
+    "./components": "./src/components/index.ts",
+    "./components/*": "./src/components/*.vue",
+    "./styles": "./src/styles/index.scss",
+    "./styles/*": "./src/styles/*",
+    "./src/*": "./src/*",
+    "./auth": "./src/auth/index.ts",
+    "./auth/*": "./src/auth/*.ts",
+    "./store": "./src/store/index.ts",
+    "./store/*": "./src/store/*.ts",
+    "./enums": "./src/enums/index.ts",
+    "./enums/*": "./src/enums/*.ts",
+    "./i18n": "./src/i18n/index.ts",
+    "./i18n/*": "./src/i18n/*.ts",
+    "./locales": "./src/locales/index.ts",
+    "./locales/*": "./src/locales/*.ts",
+    "./config": "./src/config/index.ts",
+    "./config/app.config": "./src/config/app.config.cjs",
+    "./config/apps.config": "./src/config/apps.config.ts",
+    "./config/apps.config.cjs": "./src/config/apps.config.cjs",
+    "./config/env": "./src/config/env.cjs",
+    "./config/env.cjs": "./src/config/env.cjs",
+    "./config/shared-dependencies": "./src/config/shared-dependencies.ts",
+    "./config/shared-dependencies.cjs": "./src/config/shared-dependencies.cjs",
+    "./config/project.config": "./src/config/project.config.ts",
+    "./config/project.config.cjs": "./src/config/project.config.cjs",
+    "./constants": "./src/constants/index.ts",
+    "./api": "./src/api/index.ts",
+    "./api/*": "./src/api/*.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "build": "echo \"shared package uses source files directly, no build needed\"",
+    "type-check": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "vue": "catalog:",
+    "vue-router": "catalog:",
+    "pinia": "catalog:",
+    "ant-design-vue": "catalog:",
+    "axios": "catalog:",
+    "vue-i18n": "catalog:"
+  },
+  "dependencies": {
+    "@vueuse/core": "catalog:",
+    "dayjs": "catalog:",
+    "lodash-es": "catalog:",
+    "nprogress": "catalog:"
+  },
+  "devDependencies": {
+    "@types/lodash-es": "catalog:",
+    "@types/nprogress": "catalog:",
+    "typescript": "catalog:"
+  }
+}

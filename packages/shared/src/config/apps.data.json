@@ -1,0 +1,138 @@
+{
+  "main": {
+    "name": "main_app",
+    "port": 8900,
+    "npmName": "main-app"
+  },
+  "subs": [
+    {
+      "name": "sub_user",
+      "displayName": "用户中心",
+      "port": 8901,
+      "npmName": "sub-user",
+      "directory": "sub-user",
+      "enabled": true,
+      "preload": false,
+      "exposes": {
+        "./UserList": "./src/views/user/UserList/index.vue",
+        "./UserDetail": "./src/views/user/UserDetail/index.vue",
+        "./RoleManage": "./src/views/role/RoleManage/index.vue",
+        "./MenuManage": "./src/views/system/menu/index.vue"
+      },
+      "routes": [
+        {
+          "path": "/user",
+          "name": "UserCenter",
+          "componentName": "UserList",
+          "meta": {
+            "title": "用户管理",
+            "icon": "user",
+            "permissions": ["user:view"]
+          }
+        },
+        {
+          "path": "/user/detail/:id",
+          "name": "UserDetail",
+          "componentName": "UserDetail",
+          "meta": {
+            "title": "用户详情",
+            "hideMenu": true,
+            "permissions": ["user:view"]
+          }
+        },
+        {
+          "path": "/user/role",
+          "name": "RoleManage",
+          "componentName": "RoleManage",
+          "meta": {
+            "title": "角色管理",
+            "icon": "team",
+            "permissions": ["role:view"]
+          }
+        },
+        {
+          "path": "/system/menu",
+          "name": "MenuManage",
+          "componentName": "MenuManage",
+          "meta": {
+            "title": "菜单管理",
+            "icon": "menu",
+            "permissions": ["system:view"]
+          }
+        }
+      ]
+    },
+    {
+      "name": "sub_order",
+      "displayName": "订单系统",
+      "port": 8902,
+      "npmName": "sub-order",
+      "directory": "sub-order",
+      "enabled": true,
+      "preload": false,
+      "exposes": {
+        "./OrderList": "./src/views/OrderList/index.vue",
+        "./OrderDetail": "./src/views/OrderDetail/index.vue"
+      },
+      "routes": [
+        {
+          "path": "/order",
+          "name": "OrderCenter",
+          "componentName": "OrderList",
+          "meta": {
+            "title": "订单列表",
+            "icon": "file-text",
+            "permissions": ["order:view"]
+          }
+        },
+        {
+          "path": "/order/detail/:id",
+          "name": "OrderDetail",
+          "componentName": "OrderDetail",
+          "meta": {
+            "title": "订单详情",
+            "hideMenu": true,
+            "permissions": ["order:view"]
+          }
+        }
+      ]
+    },
+    {
+      "name": "sub_dashboard",
+      "displayName": "数据看板",
+      "port": 8903,
+      "npmName": "sub-dashboard",
+      "directory": "sub-dashboard",
+      "enabled": true,
+      "preload": false,
+      "exposes": {
+        "./Dashboard": "./src/views/Dashboard/index.vue"
+      },
+      "routes": [
+        {
+          "path": "/dashboard",
+          "name": "Dashboard",
+          "componentName": "Dashboard",
+          "meta": {
+            "title": "数据看板",
+            "icon": "dashboard"
+          }
+        }
+      ]
+    }
+  ],
+  "env": {
+    "development": {
+      "baseUrl": "http://localhost",
+      "remoteEntry": "/remoteEntry.js"
+    },
+    "production": {
+      "baseUrl": "",
+      "remoteEntry": "/remoteEntry.js"
+    },
+    "uat": {
+      "baseUrl": "",
+      "remoteEntry": "/remoteEntry.js"
+    }
+  }
+}

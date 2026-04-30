@@ -1,0 +1,93 @@
+{
+  "name": "portal-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "企业级 Vue3 微前端 Monorepo 项目",
+  "scripts": {
+    "dev": "pnpm --filter main-app dev",
+    "dev:user": "pnpm --filter sub-user dev",
+    "dev:order": "pnpm --filter sub-order dev",
+    "dev:dashboard": "pnpm --filter sub-dashboard dev",
+    "dev:mock": "pnpm --filter @portal-web/mock dev",
+    "dev:all": "concurrently \"pnpm dev:mock\" \"pnpm dev\" \"pnpm dev:user\" \"pnpm dev:order\" \"pnpm dev:dashboard\"",
+    "mock": "pnpm --filter @portal-web/mock dev",
+    "build": "pnpm run build:shared && pnpm run build:subs && pnpm run build:main",
+    "build:uat": "cross-env NODE_ENV=uat pnpm build",
+    "build:prod": "cross-env NODE_ENV=production pnpm build",
+    "build:main": "pnpm --filter main-app build",
+    "build:shared": "pnpm --filter shared build",
+    "build:subs": "pnpm -r --filter \"./packages/sub-*\" build",
+    "build:analyze": "pnpm --filter main-app build:analyze",
+    "sync:versions": "tsx scripts/sync-versions.ts",
+    "check:versions": "tsx scripts/check-versions.ts",
+    "type-check": "tsc -p packages/shared/tsconfig.json --noEmit && tsc -p packages/main-app/tsconfig.json --noEmit && tsc -p packages/sub-user/tsconfig.json --noEmit && tsc -p packages/sub-order/tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "lint": "eslint --ext .vue,.ts,.tsx packages/",
+    "lint:fix": "eslint --fix --ext .vue,.ts,.tsx packages/",
+    "format": "prettier --write \"packages/**/*.{vue,ts,tsx,scss,json}\"",
+    "prepare": "husky install",
+    "commit": "cz",
+    "clean": "rimraf node_modules packages/*/node_modules packages/*/dist",
+    "reinstall": "pnpm clean && pnpm install"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^18.4.4",
+    "@commitlint/config-conventional": "^18.4.4",
+    "@playwright/test": "^1.40.1",
+    "@types/node": "^20.10.6",
+    "@typescript-eslint/eslint-plugin": "^6.18.1",
+    "@typescript-eslint/parser": "^6.18.1",
+    "@vitejs/plugin-vue": "^5.0.2",
+    "@vitest/coverage-v8": "^1.2.1",
+    "@vue/test-utils": "^2.4.4",
+    "concurrently": "^8.2.2",
+    "cross-env": "^7.0.3",
+    "cz-git": "^1.7.1",
+    "eslint": "^8.56.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-import-resolver-typescript": "^4.4.4",
+    "eslint-plugin-import": "^2.29.1",
+    "eslint-plugin-vue": "^9.19.2",
+    "happy-dom": "^13.3.1",
+    "husky": "^8.0.3",
+    "lint-staged": "^15.2.0",
+    "postcss-html": "^1.8.1",
+    "prettier": "^3.2.4",
+    "rimraf": "^5.0.5",
+    "stylelint": "^15.11.0",
+    "stylelint-config-prettier": "^9.0.5",
+    "stylelint-config-standard-scss": "^11.1.0",
+    "tsx": "^4.7.0",
+    "typescript": "catalog:",
+    "vite": "^5.0.11",
+    "vitest": "^1.2.1",
+    "vue-tsc": "^1.8.27"
+  },
+  "config": {
+    "commitizen": {
+      "path": "node_modules/cz-git"
+    }
+  },
+  "lint-staged": {
+    "*.{js,ts,vue}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{scss,css}": [
+      "stylelint --fix",
+      "prettier --write"
+    ],
+    "*.{json,md}": [
+      "prettier --write"
+    ]
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.15.9"
+}

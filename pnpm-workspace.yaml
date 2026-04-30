@@ -1,0 +1,47 @@
+packages:
+  - 'packages/*'
+  - 'mock'
+
+# Catalog: 统一依赖版本管理
+# 使用方式: "依赖名": "catalog:"
+catalog:
+  # Vue 生态
+  vue: "^3.4.21"
+  vue-router: "^4.2.5"
+  pinia: "^2.1.7"
+  vue-i18n: "^9.9.1"
+
+  # UI 框架
+  ant-design-vue: "^4.1.2"
+  "@ant-design/icons-vue": "^7.0.1"
+
+  # 工具库
+  axios: "^1.6.5"
+  dayjs: "^1.11.10"
+  nprogress: "^0.2.0"
+  lodash-es: "^4.17.21"
+  "@vueuse/core": "^10.7.2"
+
+  # 状态持久化
+  pinia-plugin-persistedstate: "^3.2.1"
+
+  # TypeScript
+  typescript: "^5.3.3"
+
+  # 构建工具
+  webpack: "^5.89.0"
+  sass: "^1.69.5"
+  sass-loader: "^13.3.3"
+  css-loader: "^6.8.1"
+  style-loader: "^3.3.3"
+
+  # Vue CLI
+  "@vue/cli-service": "^5.0.8"
+  "@vue/cli-plugin-typescript": "^5.0.8"
+  "@vue/cli-plugin-router": "^5.0.8"
+  vue-tsc: "^1.8.27"
+
+  # 类型定义
+  "@types/node": "^20.10.6"
+  "@types/nprogress": "^0.2.3"
+  "@types/lodash-es": "^4.17.12"

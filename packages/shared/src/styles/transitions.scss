@@ -1,0 +1,118 @@
+/* 过渡动画 */
+
+/* 淡入淡出 */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity var(--transition-duration) var(--transition-timing);
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+/* 滑动淡入淡出 */
+.slide-fade-enter-active {
+  transition: all var(--transition-duration) var(--transition-timing);
+}
+
+.slide-fade-leave-active {
+  transition: all var(--transition-duration) cubic-bezier(1, 0.5, 0.8, 1);
+}
+
+.slide-fade-enter-from {
+  transform: translateX(-20px);
+  opacity: 0;
+}
+
+.slide-fade-leave-to {
+  transform: translateX(20px);
+  opacity: 0;
+}
+
+/* 缩放淡入淡出 */
+.zoom-fade-enter-active,
+.zoom-fade-leave-active {
+  transition: all var(--transition-duration) var(--transition-timing);
+}
+
+.zoom-fade-enter-from,
+.zoom-fade-leave-to {
+  transform: scale(0.95);
+  opacity: 0;
+}
+
+/* 向上滑动 */
+.slide-up-enter-active,
+.slide-up-leave-active {
+  transition: all var(--transition-duration) var(--transition-timing);
+}
+
+.slide-up-enter-from,
+.slide-up-leave-to {
+  transform: translateY(10px);
+  opacity: 0;
+}
+
+/* 向下滑动 */
+.slide-down-enter-active,
+.slide-down-leave-active {
+  transition: all var(--transition-duration) var(--transition-timing);
+}
+
+.slide-down-enter-from,
+.slide-down-leave-to {
+  transform: translateY(-10px);
+  opacity: 0;
+}
+
+/* 列表动画 */
+.list-enter-active,
+.list-leave-active {
+  transition: all var(--transition-duration) var(--transition-timing);
+}
+
+.list-enter-from {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+.list-leave-to {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+.list-move {
+  transition: transform var(--transition-duration) var(--transition-timing);
+}
+
+/* 侧边栏折叠动画 */
+.sidebar-transition {
+  transition: width var(--transition-duration) var(--transition-timing);
+}
+
+// 主题切换过渡
+.theme-transition,
+.theme-transition *,
+.theme-transition *::before,
+.theme-transition *::after {
+  transition: var(--theme-transition-properties) var(--theme-transition-duration) var(--transition-timing) !important;
+}
+
+// 尊重 prefers-reduced-motion
+@media (prefers-reduced-motion: reduce) {
+  .theme-transition,
+  .theme-transition *,
+  .theme-transition *::before,
+  .theme-transition *::after {
+    transition: none !important;
+  }
+}
+
+// 全局减弱动效支持
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-duration: 0.01ms;
+    --theme-transition-duration: 0.01ms;
+  }
+}

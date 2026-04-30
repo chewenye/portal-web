@@ -1,0 +1,52 @@
+// 简体中文 - 用户模块
+
+export default {
+  list: {
+    title: '用户列表',
+    searchPlaceholder: '搜索用户名/手机号',
+    addUser: '新增用户',
+    exportUser: '导出用户',
+  },
+  form: {
+    username: '用户名',
+    nickname: '昵称',
+    email: '邮箱',
+    phone: '手机号',
+    role: '角色',
+    department: '部门',
+    status: '状态',
+    avatar: '头像',
+    password: '密码',
+    confirmPassword: '确认密码',
+    createTime: '创建时间',
+    updateTime: '更新时间',
+    lastLoginTime: '最后登录',
+  },
+  detail: {
+    title: '用户详情',
+    basicInfo: '基本信息',
+    roleInfo: '角色信息',
+    loginHistory: '登录历史',
+    editUser: '编辑用户',
+    resetPassword: '重置密码',
+  },
+  role: {
+    title: '角色管理',
+    addRole: '新增角色',
+    roleName: '角色名称',
+    roleCode: '角色编码',
+    description: '描述',
+    permissions: '权限配置',
+    assignPermission: '分配权限',
+  },
+  messages: {
+    addUserSuccess: '添加用户成功',
+    editUserSuccess: '编辑用户成功',
+    deleteUserSuccess: '删除用户成功',
+    resetPasswordSuccess: '重置密码成功',
+    addRoleSuccess: '添加角色成功',
+    editRoleSuccess: '编辑角色成功',
+    deleteRoleSuccess: '删除角色成功',
+    assignPermissionSuccess: '分配权限成功',
+  },
+}

@@ -1,0 +1,56 @@
+{
+  "name": "main-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "build:analyze": "vue-cli-service build --report",
+    "type-check": "vue-tsc --noEmit",
+    "preview": "serve dist -p 8900"
+  },
+  "dependencies": {
+    "vue": "catalog:",
+    "vue-router": "catalog:",
+    "pinia": "catalog:",
+    "ant-design-vue": "catalog:",
+    "@ant-design/icons-vue": "catalog:",
+    "axios": "catalog:",
+    "@portal-web/shared": "workspace:*",
+    "sub-user": "workspace:*",
+    "sub-order": "workspace:*",
+    "sub-dashboard": "workspace:*",
+    "pinia-plugin-persistedstate": "catalog:",
+    "nprogress": "catalog:",
+    "dayjs": "catalog:",
+    "vue-i18n": "catalog:"
+  },
+  "devDependencies": {
+    "@vue/cli-service": "catalog:",
+    "@vue/cli-plugin-typescript": "catalog:",
+    "@vue/cli-plugin-router": "catalog:",
+    "vue-tsc": "catalog:",
+    "typescript": "catalog:",
+    "webpack": "catalog:",
+    "sass": "catalog:",
+    "sass-loader": "catalog:",
+    "css-loader": "catalog:",
+    "style-loader": "catalog:",
+    "@types/node": "catalog:",
+    "@types/nprogress": "catalog:",
+    "serve": "^14.2.1",
+    "@portal-web/mock": "workspace:*"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ],
+  "msw": {
+    "workerDirectory": [
+      "public"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+// English - User Module
+
+export default {
+  list: {
+    title: 'User List',
+    searchPlaceholder: 'Search username/phone',
+    addUser: 'Add User',
+    exportUser: 'Export Users',
+  },
+  form: {
+    username: 'Username',
+    nickname: 'Nickname',
+    email: 'Email',
+    phone: 'Phone',
+    role: 'Role',
+    department: 'Department',
+    status: 'Status',
+    avatar: 'Avatar',
+    password: 'Password',
+    confirmPassword: 'Confirm Password',
+    createTime: 'Created At',
+    updateTime: 'Updated At',
+    lastLoginTime: 'Last Login',
+  },
+  detail: {
+    title: 'User Detail',
+    basicInfo: 'Basic Info',
+    roleInfo: 'Role Info',
+    loginHistory: 'Login History',
+    editUser: 'Edit User',
+    resetPassword: 'Reset Password',
+  },
+  role: {
+    title: 'Role Management',
+    addRole: 'Add Role',
+    roleName: 'Role Name',
+    roleCode: 'Role Code',
+    description: 'Description',
+    permissions: 'Permissions',
+    assignPermission: 'Assign Permissions',
+  },
+  messages: {
+    addUserSuccess: 'User added successfully',
+    editUserSuccess: 'User updated successfully',
+    deleteUserSuccess: 'User deleted successfully',
+    resetPasswordSuccess: 'Password reset successfully',
+    addRoleSuccess: 'Role added successfully',
+    editRoleSuccess: 'Role updated successfully',
+    deleteRoleSuccess: 'Role deleted successfully',
+    assignPermissionSuccess: 'Permissions assigned successfully',
+  },
+}

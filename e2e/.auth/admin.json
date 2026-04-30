@@ -1,0 +1,26 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "http://localhost:8900",
+      "localStorage": [
+        {
+          "name": "ACCESS_TOKEN",
+          "value": "{\"value\":\"mock-token-1776418172986\",\"createdAt\":1776418172988}"
+        },
+        {
+          "name": "user-store",
+          "value": "{\"token\":\"mock-token-1776418172986\",\"userInfo\":{\"id\":\"1\",\"username\":\"admin\",\"nickname\":\"管理员\",\"email\":\"admin@example.com\",\"avatar\":null,\"status\":1,\"roles\":[{\"id\":\"1\",\"name\":\"管理员\",\"code\":\"admin\"}],\"permissions\":[\"*\"]},\"roles\":[{\"id\":\"1\",\"name\":\"管理员\",\"code\":\"admin\"}],\"permissions\":[\"*\"]}"
+        },
+        {
+          "name": "REFRESH_TOKEN",
+          "value": "{\"value\":\"mock-refresh-1776418172986\",\"createdAt\":1776418172988}"
+        },
+        {
+          "name": "menu-store",
+          "value": "{\"menuList\":[],\"buttonPermissions\":[],\"menuVersion\":\"\"}"
+        }
+      ]
+    }
+  ]
+}

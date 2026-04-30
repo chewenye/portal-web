@@ -1,0 +1,41 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "jsx": "preserve",
+    "importHelpers": true,
+    "experimentalDecorators": true,
+    "strictNullChecks": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noImplicitReturns": false,
+    "noFallthroughCasesInSwitch": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "declaration": false,
+    "declarationMap": false,
+    "sourceMap": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["packages/main-app/src/*"],
+      "@portal-web/shared": ["packages/shared/src"],
+      "@portal-web/shared/*": ["packages/shared/src/*"],
+      "sub-user/*": ["packages/sub-user/src/*"],
+      "sub-order/*": ["packages/sub-order/src/*"],
+      "sub-dashboard/*": ["packages/sub-dashboard/src/*"]
+    },
+    "types": ["node", "vite/client", "vitest/globals"]
+  },
+  "exclude": [
+    "node_modules",
+    "dist",
+    "**/dist/**",
+    "**/node_modules/**"
+  ]
+}
